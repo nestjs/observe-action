@@ -2,9 +2,6 @@
 
 A GitHub Action that comments on a pull request with what the code it changes does in production: calls, response times, errors, and the error budget of any SLO on a changed route. The numbers come from [NestJS Observe](https://observe.nestjs.com).
 
-> [!NOTE]
-> Not released yet. There is no `v1` tag, and the Observe API doesn't answer the Action yet.
-
 > ### 🔭 The routes this pull request changes serve 21% of production requests
 >
 > | Changed                       | By day   |       Traffic |         Time |     Errors |
