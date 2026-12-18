@@ -5,15 +5,17 @@ A GitHub Action that comments on a pull request with what the code it changes do
 > [!NOTE]
 > Not released yet. There is no `v1` tag, and the Observe API doesn't answer the Action yet.
 
-> ### What this pull request changes in production
+> ### 🔭 The routes this pull request changes serve 21% of production requests
 >
-> - `OrdersService.applyDiscount`: 3,100 calls an hour, 4 ms average, no errors
-> - `POST /checkout/:orderId/pay`: 900 requests an hour, p95 310 ms, 0.2% server errors
->   - SLO `Checkout availability`: 20% of its error budget left
+> | Changed                       | By day   |       Traffic |         Time |     Errors |
+> | :---------------------------- | :------- | ------------: | -----------: | ---------: |
+> | `OrdersService.applyDiscount` | `▇██▇▄▄` | 3,100 an hour | 4 ms average |       none |
+> | `GET /orders`                 | `▇██▇▄▄` | 2,400 an hour |   p95 120 ms |       none |
+> | `POST /checkout/:orderId/pay` | `▇██▇▃▃` |   900 an hour |   p95 310 ms | 0.2% (5xx) |
 >
-> New, so no production data yet: `PricingService.taxOf`.
->
-> Averages over the last 7 days, for the code this pull request changes itself.
+> Averages over the last 7 days, for the code this pull request changes itself. Each bar is a whole day, oldest first.
+
+An SLO on a changed route is named as well, in a warning when little of its error budget is left.
 
 ## Set it up
 
