@@ -1,0 +1,16 @@
+name: NestJS Observe pull request impact
+description: Comments on a pull request with what the methods and routes it changes do in production.
+author: Kamil Mysliwiec
+branding:
+  icon: activity
+  color: red
+inputs:
+  route-prefix:
+    description: A path in front of every route, such as `api`. Only needed when it is not a plain string in `setGlobalPrefix()`, or when routes are mounted with `RouterModule`.
+    default: ""
+  api-url:
+    description: The Observe API. Change it only for a test server.
+    default: https://observe-api.nestjs.com
+runs:
+  using: node24
+  main: dist/index.js

@@ -1,0 +1,32 @@
+{
+  "name": "observe-action",
+  "version": "1.0.0",
+  "description": "A GitHub Action that comments on a pull request with what the code it changes does in production, from NestJS Observe.",
+  "private": true,
+  "license": "MIT",
+  "author": "Kamil Mysliwiec",
+  "homepage": "https://observe.nestjs.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nestjs/observe-action.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nestjs/observe-action/issues"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "format": "prettier --write src test scripts",
+    "format:check": "prettier --check src test scripts",
+    "test": "vitest run",
+    "check-reader": "node scripts/check-reader.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.43",
+    "esbuild": "^0.28.2",
+    "prettier": "^3.10.3",
+    "typescript": "5.9",
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
+  }
+}
